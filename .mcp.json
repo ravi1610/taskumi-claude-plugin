@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "taskumi": {
+      "type": "http",
+      "url": "https://api.taskumi.com/mcp"
+    }
+  }
+}

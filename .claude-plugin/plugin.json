@@ -1,0 +1,19 @@
+{
+  "name": "taskumi",
+  "displayName": "Taskumi",
+  "version": "1.0.0",
+  "description": "Plan your day and run your team's tasks in Taskumi from Claude: today's three, the backlog, boards, comments, reminders and agent jobs, across all your organisations.",
+  "author": {
+    "name": "Taskumi",
+    "url": "https://taskumi.com"
+  },
+  "homepage": "https://taskumi.com",
+  "repository": "https://github.com/ravi1610/taskumi-claude-plugin",
+  "license": "MIT",
+  "keywords": ["tasks", "planner", "productivity", "focus", "kanban", "project-management", "todo"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://github.com/ravi1610/taskumi-claude-plugin#readme",
+  "supportUrl": "https://taskumi.com/contact",
+  "privacyPolicyUrl": "https://taskumi.com/privacy",
+  "termsOfServiceUrl": "https://taskumi.com/terms"
+}

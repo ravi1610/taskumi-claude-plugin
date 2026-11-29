@@ -1,0 +1,15 @@
+{
+  "name": "taskumi",
+  "description": "Taskumi's plugin for Claude: the Taskumi connector and a planning skill.",
+  "owner": {
+    "name": "Taskumi",
+    "url": "https://taskumi.com"
+  },
+  "plugins": [
+    {
+      "name": "taskumi",
+      "source": "./",
+      "description": "Plan your day and run your team's tasks in Taskumi from Claude."
+    }
+  ]
+}
