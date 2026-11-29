@@ -68,7 +68,7 @@ privacy@taskumi.com.
 
 ## Support
 
-Help and contact: [taskumi.com/contact](https://taskumi.com/contact) or hello@taskumi.com.
+Full documentation: [taskumi.com/mcp](https://taskumi.com/mcp). Help and contact: [taskumi.com/contact](https://taskumi.com/contact) or hello@taskumi.com.
 
 ## License
 
